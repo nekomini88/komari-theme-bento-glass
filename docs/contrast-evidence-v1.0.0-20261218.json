@@ -1,0 +1,268 @@
+{
+  "theme": "Bento Glass",
+  "version": "1.0.0",
+  "date": "2026-12-18",
+  "tool": "scripts/contrast-probe.js",
+  "viewport": "1600x1000",
+  "locale": "zh-CN",
+  "appearance": "dark",
+  "sweeps": 10,
+  "total_fails": 0,
+  "worst_fails": [],
+  "lowest_passing": [
+    {
+      "text": "388.6 MB",
+      "ratio": 6.48,
+      "need": 4.5,
+      "size": 9,
+      "cls": "bento-node-gauge-sub"
+    },
+    {
+      "text": "6.31 GB",
+      "ratio": 6.48,
+      "need": 4.5,
+      "size": 9,
+      "cls": "bento-node-gauge-sub"
+    },
+    {
+      "text": "481.8 MB",
+      "ratio": 6.48,
+      "need": 4.5,
+      "size": 9,
+      "cls": "bento-node-gauge-sub"
+    },
+    {
+      "text": "72.98 GB",
+      "ratio": 6.48,
+      "need": 4.5,
+      "size": 9,
+      "cls": "bento-node-gauge-sub"
+    },
+    {
+      "text": "480.3 MB",
+      "ratio": 6.48,
+      "need": 4.5,
+      "size": 9,
+      "cls": "bento-node-gauge-sub"
+    },
+    {
+      "text": "484.5 MB",
+      "ratio": 6.48,
+      "need": 4.5,
+      "size": 9,
+      "cls": "bento-node-gauge-sub"
+    }
+  ],
+  "per_sweep": [
+    {
+      "sweep": 1,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "388.6 MB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        },
+        {
+          "text": "6.31 GB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        }
+      ]
+    },
+    {
+      "sweep": 2,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "388.6 MB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        },
+        {
+          "text": "6.31 GB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        }
+      ]
+    },
+    {
+      "sweep": 3,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "388.6 MB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        },
+        {
+          "text": "6.31 GB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        }
+      ]
+    },
+    {
+      "sweep": 4,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "388.6 MB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        },
+        {
+          "text": "6.31 GB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        }
+      ]
+    },
+    {
+      "sweep": 5,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "388.6 MB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        },
+        {
+          "text": "6.31 GB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        }
+      ]
+    },
+    {
+      "sweep": 6,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "388.6 MB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        },
+        {
+          "text": "6.31 GB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        }
+      ]
+    },
+    {
+      "sweep": 7,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "388.6 MB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        },
+        {
+          "text": "6.31 GB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        }
+      ]
+    },
+    {
+      "sweep": 8,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "388.6 MB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        },
+        {
+          "text": "6.31 GB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        }
+      ]
+    },
+    {
+      "sweep": 9,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "388.6 MB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        },
+        {
+          "text": "6.31 GB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        }
+      ]
+    },
+    {
+      "sweep": 10,
+      "checked": 142,
+      "fails": 0,
+      "lowest": [
+        {
+          "text": "388.6 MB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        },
+        {
+          "text": "6.31 GB",
+          "ratio": 6.48,
+          "need": 4.5,
+          "size": 9,
+          "cls": "bento-node-gauge-sub"
+        }
+      ]
+    }
+  ]
+}

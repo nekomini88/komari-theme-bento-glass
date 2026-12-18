@@ -1,0 +1,88 @@
+/* Bento Glass theme tokens — aurora #4F7CFF / #8B5CF6 / #EC4899 / #22D3EE + white glass */
+:root,
+.light,
+.dark {
+  --bt-font: "Inter", "Manrope", "Plus Jakarta Sans", "SF Pro Display", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  --bt-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --bt-bg: #0b1238;
+  --bt-card: rgba(255, 255, 255, 0.08);
+  --bt-card-2: rgba(255, 255, 255, 0.16);
+  --bt-card-inset: rgba(8, 14, 44, 0.42);
+  --bt-ink: #ffffff;
+  --bt-ink-2: #eef2ff;
+  --bt-muted: #d9e2ff;
+  --bt-placeholder: #d5defa;
+  --bt-divider: rgba(255, 255, 255, 0.20);
+  --bt-ring-track: rgba(255, 255, 255, 0.18);
+
+  --bt-gold: #4F7CFF;
+  --bt-gold-ring: #4F7CFF;
+  --bt-gold-ring-soft: #22D3EE;
+  --bt-gold-ink: #aeeeff;
+  --bt-gold-chip: rgba(79, 124, 255, 0.28);
+
+  --bt-mint: #8B5CF6;
+  --bt-mint-ring: #8B5CF6;
+  --bt-mint-ring-soft: #C4B5FD;
+  --bt-mint-ink: #ded0ff;
+  --bt-mint-chip: rgba(139, 92, 246, 0.30);
+
+  --bt-lavender: #EC4899;
+  --bt-lavender-ring: #EC4899;
+  --bt-lavender-ring-soft: #F9A8D4;
+  --bt-lavender-ink: #ffc9e4;
+  --bt-lavender-chip: rgba(236, 72, 153, 0.28);
+
+  --bt-coral: #22D3EE;
+  --bt-coral-ring: #22D3EE;
+  --bt-coral-ring-soft: #4F7CFF;
+  --bt-coral-ink: #a8e9ff;
+  --bt-coral-chip: rgba(34, 211, 238, 0.22);
+
+  --bt-green: #34D399;
+  --bt-green-ink: #a7f3d0;
+  --bt-green-chip: rgba(52, 211, 153, 0.18);
+
+  --bt-action: #4F7CFF;
+  --bt-action-ink: #9cc4ff;
+  --bt-action-button: linear-gradient(135deg, #3157e0 0%, #6d3fd4 100%);
+  --bt-action-button-solid: #3b5bdb;
+  --bt-action-glow: rgba(79, 124, 255, 0.35);
+  --bt-deep-teal: #22D3EE;
+
+  --bt-card-edge: linear-gradient(135deg, rgba(34, 211, 238, 0.85) 0%, rgba(139, 92, 246, 0.68) 35%, rgba(236, 72, 153, 0.78) 68%, rgba(79, 124, 255, 0.90) 100%);
+  --bt-card-edge-opacity: 0.55;
+  --bt-card-halo: 0 16px 38px rgba(79, 124, 255, 0.22);
+  --bt-radius-xl: 24px;
+
+  --bt-shadow-out:
+    0 18px 42px rgba(4, 8, 32, 0.36),
+    0 4px 12px rgba(4, 8, 32, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  --bt-shadow-out-sm:
+    0 10px 26px rgba(4, 8, 32, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  --bt-shadow-out-xs:
+    0 4px 12px rgba(4, 8, 32, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.20);
+  --bt-shadow-hover:
+    0 24px 52px rgba(4, 8, 32, 0.42),
+    0 6px 16px rgba(4, 8, 32, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.32);
+  --bt-shadow-in:
+    inset 0 1px 2px rgba(4, 8, 32, 0.35),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.10);
+  --bt-shadow-in-sm:
+    inset 0 1px 2px rgba(4, 8, 32, 0.30),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  --bt-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+
+  --bt-bg-glow:
+    radial-gradient(48% 54% at 8% 6%, rgba(79, 124, 255, 0.78) 0%, transparent 68%),
+    radial-gradient(46% 50% at 94% 12%, rgba(139, 92, 246, 0.72) 0%, transparent 66%),
+    radial-gradient(42% 48% at 88% 94%, rgba(236, 72, 153, 0.64) 0%, transparent 66%),
+    radial-gradient(40% 46% at 6% 92%, rgba(34, 211, 238, 0.62) 0%, transparent 64%),
+    linear-gradient(135deg, #101c5c 0%, #221c6b 36%, #3e1a6e 64%, #0e285f 100%);
+  --bt-scroll-thumb: rgba(255, 255, 255, 0.35);
+}
